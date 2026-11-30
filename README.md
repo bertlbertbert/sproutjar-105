@@ -1,0 +1,114 @@
+# SproutJar 105 – sprouting lid and draining stand for 105 mm screw-top jars
+
+![SproutJar 105](images/01_hero.jpg)
+
+Turn a large glass jar with a 105 mm threaded neck into a sprouting jar. A knurled screw ring holds a
+removable sieve insert (fine or coarse mesh), and a tilted stand keeps the jar upside down at 45°,
+so the rinse water drains off while air reaches the sprouts. Our first batch was broccoli sprouts.
+
+| Folder | Content |
+|---|---|
+| [`stl/`](stl) | all printable parts as STL |
+| [`3mf/`](3mf) | the Bambu Studio projects we printed from (X1 Carbon, 0.4 mm nozzle) |
+| [`images/`](images) | photos, renderings and the dimension drawing |
+
+## Does it fit my jar?
+
+| | |
+|---|---|
+| **Made for** | glass jars with an external thread of **105 mm major (outside) diameter**, right-hand, single start, **pitch 4.8 mm**. On our jar the 105 mm were measured with a caliper; the pitch was chosen with a fit test of four printed test rings (4.2 / 4.8 / 5.4 / 6.0 mm), and 4.8 mm screwed on cleanly |
+| **Tested on** | one jar only. Thread depth and profile of other jars may differ; the ring has 0.5 mm radial and 0.25 mm axial play per flank built in. If unsure, print the ring first and try it before printing the rest |
+| **Stand** | sized for a jar body of roughly Ø 110 mm and roughly 190 mm length (estimated for our jar, not measured); other jar sizes are untested |
+| **Does not fit** | lug (twist-off) closures, mason jars (regular or wide mouth), and any thread with a different diameter or pitch |
+
+Measure your jar before you print: the thread major diameter with a caliper, and the pitch as the
+distance between two thread crests (or lay a ruler along the neck over five turns and divide by 5).
+
+## Parts
+
+| Part | File | Size (mm) | Material we used |
+|---|---|---|---|
+| Screw ring | `stl/sproutjar105_screw_ring.stl` | Ø 116.4 × 20, opening Ø 88 | PLA Matte, green |
+| Sieve insert, fine mesh 0.8 mm (cress, alfalfa, broccoli, rocket) | `stl/sproutjar105_sieve_fine_0.8mm.stl` | Ø 101.4 × 2.4 | PLA Matte, ivory white |
+| Sieve insert, coarse mesh 2.0 mm (mung beans, lentils, chickpeas) | `stl/sproutjar105_sieve_coarse_2.0mm.stl` | Ø 101.4 × 2.4 | PLA Matte, ivory white |
+| Draining stand | `stl/sproutjar105_draining_stand.stl` | 137.4 × 130 × 128.7 | PLA Matte, green |
+
+The sieves carry a small engraved label on the rim: `FEIN 0,8` and `GROB 2,0` (German for fine and
+coarse). The screw ring has six shallow grooves in its top face, so water can still run off when the
+jar stands upside down on a flat plate instead of the stand.
+
+![dimension drawing](images/11_dimension_drawing.png)
+
+## Print settings
+
+All projects in [`3mf/`](3mf) are the ones we printed on a Bambu Lab X1 Carbon with a 0.4 mm nozzle:
+0.20 mm layers, 3 walls, 15 % infill, outer walls at 60 mm/s, **no supports**.
+
+| Project | Slicer estimate | Filament | Notes |
+|---|---|---|---|
+| `sproutjar105_screw_ring_x1c_pla_matte.3mf` | 1 h 59 min | 40 g | printed top face down on the bed |
+| `sproutjar105_sieves_fine_coarse_x1c_pla_matte.3mf` | 1 h 04 min | 19 g | both sieves on one plate |
+| `sproutjar105_draining_stand_x1c_pla_matte.3mf` | 3 h 47 min | 89 g | 5 mm brim (outer only), the feet are narrow |
+| **Total** | **about 6 h 50 min** | **about 150 g** | |
+
+Print orientation: the screw ring with its top face (the side with the drain grooves) on the bed, the
+sieves flat, the stand on its feet as it stands on the table. Units are millimetres. Remove the brim
+of the stand cleanly and check the sieve openings in the slicer preview: the 0.8 mm mesh needs a
+0.4 mm nozzle and a well calibrated printer, otherwise the openings close up.
+
+## How to use it
+
+1. Put the seeds into the jar. Drop the sieve insert into the screw ring (either side up, it rests on
+   the inner ledge) and screw the ring onto the jar.
+2. Soak the seeds, pour the water off through the sieve.
+3. Set the jar upside down into the stand. Rinse and drain two or three times a day.
+4. To clean, unscrew the ring and lift the sieve out.
+
+## Food contact
+
+These parts touch food and water, and sprouts grow in a warm, moist environment where germs multiply
+easily. A finished FDM print is **not** food safe just because the filament is: layer lines and
+fine mesh openings are hard to clean, and colourants, additives and the nozzle also matter. We make no
+claim that these parts are food safe. If you print them for food use, choose a filament whose
+manufacturer states food contact suitability, clean the parts by hand right after every use (PLA
+softens in a hot dishwasher), let them dry completely, and replace them as soon as they show cracks,
+rough spots or discolouration.
+
+## Photos
+
+| | |
+|---|---|
+| ![three-quarter view](images/02_photo_three_quarter.jpg) | ![side view](images/03_photo_side.jpg) |
+| Broccoli sprouts draining at 45° | Side view: the ring rests in the cradle of the stand |
+| ![front view](images/04_photo_front.jpg) | ![back view](images/05_photo_back.jpg) |
+| Front view: knurled screw ring with the sieve inside | Back view: jar bottom up |
+
+Renderings: [sieve inserts](images/06_render_sieve_inserts.png),
+[fine mesh detail](images/07_render_fine_mesh_detail.png),
+[screw ring top](images/08_render_screw_ring_top.png),
+[screw ring thread side](images/09_render_screw_ring_thread_side.png),
+[lid on a jar](images/10_render_lid_on_jar.png).
+
+## Kurzfassung auf Deutsch
+
+Sprossendeckel und Abtropfständer für große Schraubgläser mit **105 mm Gewinde-Außendurchmesser,
+Steigung 4,8 mm** (rechtsgängig, eingängig). Ein gerändelter Schraubring hält einen herausnehmbaren
+Siebeinsatz (fein 0,8 mm für Kresse, Alfalfa, Brokkoli; grob 2,0 mm für Mungbohnen, Linsen,
+Kichererbsen). Der Ständer hält das Glas mit 45° kopfüber, damit das Spülwasser abläuft.
+
+**Gemacht für:** Gläser mit 105 mm Gewinde-Außendurchmesser (gemessen) und 4,8 mm Steigung (mit
+Probedrucken ermittelt), getestet an einem einzigen Glas; Ständer für einen Glaskörper von grob
+Ø 110 × 190 mm (geschätzt). Im Zweifel zuerst nur den Ring drucken und probieren.
+**Passt nicht für:** Twist-off-Deckel (Nockengewinde), Mason Jars, andere Gewindedurchmesser oder
+Steigungen. Gedruckt aus PLA Matt auf einem Bambu Lab X1 Carbon, 0,20 mm, 3 Wände, 15 % Füllung,
+ohne Stützen; der Ständer braucht einen Brim (5 mm). Zusammen rund 6 h 50 min und 150 g Filament.
+Ein FDM-Druck ist nicht automatisch lebensmittelecht: Filament mit Herstellerfreigabe für
+Lebensmittelkontakt wählen, nach jeder Nutzung von Hand reinigen, ganz trocknen lassen, nicht in den
+heißen Geschirrspüler und bei Rissen oder rauen Stellen neu drucken.
+
+## Licence
+
+© 2026 Bertlab. 3D models (`stl/`), project files (`3mf/`), photos, renderings and drawings
+(`images/`) and this README are licensed under
+[CC BY-NC-SA 4.0](LICENSE): share and adapt for non-commercial use, with attribution, under the same
+licence.
