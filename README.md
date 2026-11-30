@@ -5,6 +5,7 @@
 Turn a large glass jar with a 105 mm threaded neck into a sprouting jar. A knurled screw ring holds a
 removable sieve insert (fine or coarse mesh), and a tilted stand keeps the jar upside down at 45°,
 so the rinse water drains off while air reaches the sprouts. Our first batch was broccoli sprouts.
+Tested on one jar so far; please check that your jar's thread matches before you print everything.
 
 | Folder | Content |
 |---|---|
@@ -70,7 +71,8 @@ These parts touch food and water, and sprouts grow in a warm, moist environment 
 easily. A finished FDM print is **not** food safe just because the filament is: layer lines and
 fine mesh openings are hard to clean, and colourants, additives and the nozzle also matter. We make no
 claim that these parts are food safe. If you print them for food use, choose a filament whose
-manufacturer states food contact suitability, clean the parts by hand right after every use (PLA
+manufacturer states food contact suitability, print with a clean nozzle and extruder path suited for
+food contact (for example a stainless steel nozzle, no leftovers of other materials), clean the parts by hand right after every use (PLA
 softens in a hot dishwasher), let them dry completely, and replace them as soon as they show cracks,
 rough spots or discolouration.
 
@@ -103,7 +105,7 @@ Probedrucken ermittelt), getestet an einem einzigen Glas; Ständer für einen Gl
 Steigungen. Gedruckt aus PLA Matt auf einem Bambu Lab X1 Carbon, 0,20 mm, 3 Wände, 15 % Füllung,
 ohne Stützen; der Ständer braucht einen Brim (5 mm). Zusammen rund 6 h 50 min und 150 g Filament.
 Ein FDM-Druck ist nicht automatisch lebensmittelecht: Filament mit Herstellerfreigabe für
-Lebensmittelkontakt wählen, nach jeder Nutzung von Hand reinigen, ganz trocknen lassen, nicht in den
+Lebensmittelkontakt wählen, mit sauberer, für Lebensmittel geeigneter Düse drucken (etwa Edelstahl), nach jeder Nutzung von Hand reinigen, ganz trocknen lassen, nicht in den
 heißen Geschirrspüler und bei Rissen oder rauen Stellen neu drucken.
 
 ## Licence
