@@ -20,10 +20,30 @@ Tested on one jar so far; please check that your jar's thread matches before you
 | **Made for** | glass jars with an external thread of **105 mm major (outside) diameter**, right-hand, single start, **pitch 4.8 mm**. On our jar the 105 mm were measured with a caliper; the pitch was chosen with a fit test of four printed test rings (4.2 / 4.8 / 5.4 / 6.0 mm), and 4.8 mm screwed on cleanly |
 | **Tested on** | one jar only. Thread depth and profile of other jars may differ; the ring has 0.5 mm radial and 0.25 mm axial play per flank built in. If unsure, print the ring first and try it before printing the rest |
 | **Stand** | sized for a jar body of roughly Ø 110 mm and roughly 190 mm length (estimated for our jar, not measured); other jar sizes are untested |
-| **Does not fit** | lug (twist-off) closures, mason jars (regular or wide mouth), and any thread with a different diameter or pitch |
+| **Does not fit** | lug (twist-off) closures and any other thread diameter or pitch. North American Mason jars have their own files, see the section below |
 
 Measure your jar before you print: the thread major diameter with a caliper, and the pitch as the
 distance between two thread crests (or lay a ruler along the neck over five turns and divide by 5).
+
+## North American Mason jars (Wide Mouth / Regular Mouth)
+
+Same screw ring and sieve design as the 105 mm version, resized for the two common North American Mason jar sizes. The 105 mm version is printed and in use here; **the Mason versions have not been tested on a real Mason jar yet**, because we do not have any. Please print the test ring first, and we would love to hear how it fits.
+
+| | Wide Mouth | Regular Mouth |
+|---|---|---|
+| Jar thread, outside diameter | about 86 mm (modelled 85.85 mm) | about 70 mm (modelled 69.85 mm), finish 70-450 |
+| Pitch | 6.35 mm (4 threads per inch), single start, right-hand | 6.35 mm (4 threads per inch), single start, right-hand |
+| Screw ring thread | groove Ø 86.85, crests Ø 83.6 | groove Ø 70.85, crests Ø 67.6 |
+| Screw ring | `stl/sproutjar_mason_wide_screw_ring.stl`, Ø 97.3 × 20 | `stl/sproutjar_mason_regular_screw_ring.stl`, Ø 81.3 × 20 |
+| Sieve insert, fine mesh 0.8 mm | `stl/sproutjar_mason_wide_sieve_fine_0.8mm.stl`, Ø 82.8 × 2.4 | `stl/sproutjar_mason_regular_sieve_fine_0.8mm.stl`, Ø 66.8 × 2.4 |
+| Sieve insert, coarse mesh 2.0 mm | `stl/sproutjar_mason_wide_sieve_coarse_2.0mm.stl`, Ø 82.8 × 2.4 | `stl/sproutjar_mason_regular_sieve_coarse_2.0mm.stl`, Ø 66.8 × 2.4 |
+| Test ring (same thread as the screw ring) | `stl/sproutjar_mason_wide_test_ring.stl`, body Ø 96.1 × 10, 96.9 across the raised label | `stl/sproutjar_mason_regular_test_ring.stl`, body Ø 80.1 × 10, 80.9 across the raised label |
+
+- The thread values are derived from one published 70-450 closure drawing, published CAD data and measurements and fit tests by other makers; none comes from our own jar. The Wide Mouth pitch is the least certain value.
+- **Print the test ring first** and screw it onto your jar. If it runs on smoothly and sits snug, print the ring and the sieves. If it is too tight or too loose, please tell us.
+- Print settings as above (0.20 mm layers, 3 walls, 15 % infill, no supports). The screw ring prints top face down like the 105 mm ring. Slicer estimate for all eight Mason parts on one plate: about 5 h 45 min and 110 g (not printed by us yet).
+- The sieves carry an English label on the rim: FINE 0.8 or COARSE 2.0, followed by W (Wide Mouth) or R (Regular Mouth). The sieve rests on the inner ledge of the ring, and the rim of the jar presses it in place.
+- The draining stand was sized for our 105 mm jar; with Mason jars it is untested.
 
 ## Parts
 
@@ -101,12 +121,14 @@ Kichererbsen). Der Ständer hält das Glas mit 45° kopfüber, damit das Spülwa
 **Gemacht für:** Gläser mit 105 mm Gewinde-Außendurchmesser (gemessen) und 4,8 mm Steigung (mit
 Probedrucken ermittelt), getestet an einem einzigen Glas; Ständer für einen Glaskörper von grob
 Ø 110 × 190 mm (geschätzt). Im Zweifel zuerst nur den Ring drucken und probieren.
-**Passt nicht für:** Twist-off-Deckel (Nockengewinde), Mason Jars, andere Gewindedurchmesser oder
+**Passt nicht für:** Twist-off-Deckel (Nockengewinde), andere Gewindedurchmesser oder
 Steigungen. Gedruckt aus PLA Matt auf einem Bambu Lab X1 Carbon, 0,20 mm, 3 Wände, 15 % Füllung,
 ohne Stützen; der Ständer braucht einen Brim (5 mm). Zusammen rund 6 h 50 min und 150 g Filament.
 Ein FDM-Druck ist nicht automatisch lebensmittelecht: Filament mit Herstellerfreigabe für
 Lebensmittelkontakt wählen, mit sauberer, für Lebensmittel geeigneter Düse drucken (etwa Edelstahl), nach jeder Nutzung von Hand reinigen, ganz trocknen lassen, nicht in den
 heißen Geschirrspüler und bei Rissen oder rauen Stellen neu drucken.
+
+**Nordamerikanische Mason Jars:** eigene Dateien für Wide Mouth (rund 86 mm) und Regular Mouth (rund 70 mm, Finish 70-450), Steigung 6,35 mm, je Schraubring, Sieb fein und grob sowie Testring. Gleiche Grundkonstruktion wie die erprobte 105-mm-Version; die Mason-Passform ist noch nicht erprobt: zuerst den Testring drucken und aufschrauben, Rückmeldung zur Passung ist willkommen.
 
 ## Licence
 
