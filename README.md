@@ -43,7 +43,28 @@ Same screw ring and sieve design as the 105 mm version, resized for the two comm
 - **Print the test ring first** and screw it onto your jar. If it runs on smoothly and sits snug, print the ring and the sieves. If it is too tight or too loose, please tell us.
 - Print settings as above (0.20 mm layers, 3 walls, 15 % infill, no supports). The screw ring prints top face down like the 105 mm ring. Slicer estimate for all eight Mason parts on one plate: about 5 h 45 min and 110 g (not printed by us yet).
 - The sieves carry an English label on the rim: FINE 0.8 or COARSE 2.0, followed by W (Wide Mouth) or R (Regular Mouth). The sieve rests on the inner ledge of the ring, and the rim of the jar presses it in place.
-- The draining stand was sized for our 105 mm jar; with Mason jars it is untested.
+- The open draining stand is sized for our 105 mm jar. For Mason jars, use the tank stand versions below.
+
+## Tank stand (second option)
+
+The same tilted stand, with the space between the legs closed by a floor and walls: a small tank right
+under the lid catches the rinse water, so the jar needs no plate underneath and no trip to the sink.
+The inside has rounded corners, so it is easy to empty and wipe clean. Thanks to Joe for the idea!
+
+| | 105 mm jar | Mason Wide Mouth | Mason Regular Mouth |
+|---|---|---|---|
+| File | `sproutjar105_tank_stand.stl` | `sproutjar_mason_wide_tank_stand.stl` | `sproutjar_mason_regular_tank_stand.stl` |
+| Holds | the 105 mm screw ring | the Wide Mouth screw ring | the Regular Mouth screw ring |
+| Size (mm) | 137.4 × 130 × 128.7 | 143.1 × 130 × 124.9 | 147.3 × 130 × 118.9 |
+| Tank, inside (mm) | 129.9 × 65, rim 19 high | 135.6 × 65, rim 19 high | 139.8 × 55, rim 19 high |
+| Usable volume | about 110 ml | about 115 ml | about 100 ml |
+| Slicer estimate | 5 h 23 min, 153 g | 5 h 37 min, 160 g | 5 h 13 min, 149 g |
+
+- Print it on its feet like the open stand, no supports, 5 mm brim. Use 6 walls and 12 solid bottom
+  layers, so the tank stays watertight.
+- The Mason versions are sized for a typical 1 quart jar (body about Ø 104 mm Wide Mouth, Ø 98 mm
+  Regular Mouth). If your jar sits differently, we would love to hear about it.
+- Empty the tank after rinsing and let it dry, standing water is no friend of sprouts.
 
 ## Parts
 
@@ -109,7 +130,11 @@ Renderings: [sieve inserts](images/06_render_sieve_inserts.png),
 [fine mesh detail](images/07_render_fine_mesh_detail.png),
 [screw ring top](images/08_render_screw_ring_top.png),
 [screw ring thread side](images/09_render_screw_ring_thread_side.png),
-[lid on a jar](images/10_render_lid_on_jar.png).
+[lid on a jar](images/10_render_lid_on_jar.png),
+[tank stand 105 mm](images/14_render_tank_stand_105.png),
+[tank stand Mason Wide](images/15_render_tank_stand_mason_wide.png),
+[tank stand Mason Regular](images/16_render_tank_stand_mason_regular.png),
+[tank from above](images/17_render_tank_stand_empty_top.png).
 
 ## Kurzfassung auf Deutsch
 
@@ -129,6 +154,8 @@ Lebensmittelkontakt wählen, mit sauberer, für Lebensmittel geeigneter Düse dr
 heißen Geschirrspüler und bei Rissen oder rauen Stellen neu drucken.
 
 **Nordamerikanische Mason Jars:** eigene Dateien für Wide Mouth (rund 86 mm) und Regular Mouth (rund 70 mm, Finish 70-450), Steigung 6,35 mm, je Schraubring, Sieb fein und grob sowie Testring. Gleiche Grundkonstruktion wie die erprobte 105-mm-Version; die Mason-Passform ist noch nicht erprobt: zuerst den Testring drucken und aufschrauben, Rückmeldung zur Passung ist willkommen.
+
+**Abtropfwanne als zweite Option:** derselbe schräge Ständer, zwischen den Beinen mit Boden und Wänden geschlossen, darunter fängt eine kleine Wanne das Spülwasser auf (rund 100 bis 115 ml, runde Innenecken). Passt für das 105-mm-Glas sowie für Mason Wide Mouth und Regular Mouth (ausgelegt für ein übliches 1-Quart-Glas). Druck auf den Füßen ohne Stützen, 5 mm Brim, 6 Wände und 12 volle Bodenlagen, damit die Wanne dicht bleibt. Die Wanne nach dem Spülen leeren und trocknen lassen.
 
 ## Licence
 
