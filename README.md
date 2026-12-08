@@ -5,6 +5,10 @@
 **Update, December 8, 2026:** New: tank stand, now printed and tested. It catches the drips.  
 *Neu: Die Abtropfwanne ist jetzt gedruckt und getestet, sie fängt die Tropfen auf.*
 
+**Test first:** print the tiny test ring for your jar (about 20 minutes, under 15 g) and check the thread before printing the lid and stand. 105 mm jar, Mason Wide or Mason Regular: `sproutjar105_test_ring.stl`, `sproutjar_mason_wide_test_ring.stl`, `sproutjar_mason_regular_test_ring.stl`.  
+Need another jar size? Open an issue here on GitHub with your jar's opening diameter (outside of the thread) and we'll take a look.  
+*Zuerst testen: den kleinen Testring für das eigene Glas drucken (rund 20 Minuten, unter 15 g) und das Gewinde prüfen, bevor Deckel und Ständer gedruckt werden. Anderes Glas? Einfach ein Issue hier auf GitHub mit dem Außendurchmesser des Gewindes schicken, wir schauen es uns an.*
+
 ![Tank stand, side view](images/18_photo_tank_stand_side.jpg)
 
 Turn a large glass jar with a 105 mm threaded neck into a sprouting jar. A knurled screw ring holds a
@@ -23,7 +27,7 @@ Tested on one jar so far; please check that your jar's thread matches before you
 | | |
 |---|---|
 | **Made for** | glass jars with an external thread of **105 mm major (outside) diameter**, right-hand, single start, **pitch 4.8 mm**. On our jar the 105 mm were measured with a caliper; the pitch was chosen with a fit test of four printed test rings (4.2 / 4.8 / 5.4 / 6.0 mm), and 4.8 mm screwed on cleanly |
-| **Tested on** | one jar only. Thread depth and profile of other jars may differ; the ring has 0.5 mm radial and 0.25 mm axial play per flank built in. If unsure, print the ring first and try it before printing the rest |
+| **Tested on** | one jar only. Thread depth and profile of other jars may differ; the ring has 0.5 mm radial and 0.25 mm axial play per flank built in. If unsure, print the test ring `stl/sproutjar105_test_ring.stl` first and try it before printing the rest |
 | **Stand** | sized for a jar body of roughly Ø 110 mm and roughly 190 mm length (estimated for our jar, not measured); other jar sizes are untested |
 | **Does not fit** | lug (twist-off) closures and any other thread diameter or pitch. North American Mason jars have their own files, see the section below |
 
@@ -79,6 +83,7 @@ The inside has rounded corners, so it is easy to empty and wipe clean. Thanks to
 | Sieve insert, fine mesh 0.8 mm (cress, alfalfa, broccoli, rocket) | `stl/sproutjar105_sieve_fine_0.8mm.stl` | Ø 101.4 × 2.4 | PLA Matte, ivory white |
 | Sieve insert, coarse mesh 2.0 mm (mung beans, lentils, chickpeas) | `stl/sproutjar105_sieve_coarse_2.0mm.stl` | Ø 101.4 × 2.4 | PLA Matte, ivory white |
 | Draining stand | `stl/sproutjar105_draining_stand.stl` | 137.4 × 130 × 128.7 | PLA Matte, green |
+| Test ring (same thread as the screw ring) | `stl/sproutjar105_test_ring.stl` | Ø 115.2 × 7.5 (116.0 across the label), about 19 min, 12.6 g, no brim | PLA Matte |
 
 The sieves carry a small engraved label on the rim: `FEIN 0,8` and `GROB 2,0` (German for fine and
 coarse). The screw ring has six shallow grooves in its top face, so water can still run off when the
@@ -150,7 +155,7 @@ Kichererbsen). Der Ständer hält das Glas mit 45° kopfüber, damit das Spülwa
 
 **Gemacht für:** Gläser mit 105 mm Gewinde-Außendurchmesser (gemessen) und 4,8 mm Steigung (mit
 Probedrucken ermittelt), getestet an einem einzigen Glas; Ständer für einen Glaskörper von grob
-Ø 110 × 190 mm (geschätzt). Im Zweifel zuerst nur den Ring drucken und probieren.
+Ø 110 × 190 mm (geschätzt). Im Zweifel zuerst den Testring drucken und probieren.
 **Passt nicht für:** Twist-off-Deckel (Nockengewinde), andere Gewindedurchmesser oder
 Steigungen. Gedruckt aus PLA Matt auf einem Bambu Lab X1 Carbon, 0,20 mm, 3 Wände, 15 % Füllung,
 ohne Stützen; der Ständer braucht einen Brim (5 mm). Zusammen rund 6 h 50 min und 150 g Filament.
