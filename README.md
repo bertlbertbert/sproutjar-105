@@ -1,6 +1,11 @@
 # SproutJar 105 – sprouting lid and draining stand for 105 mm screw-top jars
 
-![SproutJar 105](images/01_hero.jpg)
+![SproutJar 105](images/00_hero_tank_stand.jpg)
+
+**Update, December 8, 2026:** New: tank stand, now printed and tested. It catches the drips.  
+*Neu: Die Abtropfwanne ist jetzt gedruckt und getestet, sie fängt die Tropfen auf.*
+
+![Tank stand, side view](images/18_photo_tank_stand_side.jpg)
 
 Turn a large glass jar with a 105 mm threaded neck into a sprouting jar. A knurled screw ring holds a
 removable sieve insert (fine or coarse mesh), and a tilted stand keeps the jar upside down at 45°,
@@ -49,7 +54,7 @@ Same screw ring and sieve design as the 105 mm version, resized for the two comm
 
 The same tilted stand, with the space between the legs closed by a floor and walls: a small tank right
 under the lid catches the rinse water, so the jar needs no plate underneath and no trip to the sink.
-The inside has rounded corners, so it is easy to empty and wipe clean. Thanks to Joe for the idea!
+The inside has rounded corners, so it is easy to empty and wipe clean. Thanks to Joe for the idea! We have now printed the 105 mm version and tested it: the drips land in the tank.
 
 | | 105 mm jar | Mason Wide Mouth | Mason Regular Mouth |
 |---|---|---|---|
